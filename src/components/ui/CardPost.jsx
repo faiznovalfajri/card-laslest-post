@@ -19,7 +19,7 @@ const CardPost = () => {
     // menggunakan [] dependency array untuk dijalankan saat pertama kali di render
     useEffect(() => {
         fetchApi()
-    }, [])
+    }, [data])
 
     return (
         <div className='w-full h-full grid grid-cols-3 justify-between p-20 gap-20 text-start'>

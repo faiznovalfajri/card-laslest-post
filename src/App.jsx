@@ -1,11 +1,11 @@
 import React from 'react'
-import CardPost from './components/CardPost'
+import TestimonialSection from './components/feature/TestimonialSection'
 
 const App = () => {
   return (
-    <div className='w-screen h-screen py-10 text-center'>
-      <h1 className='text-4xl text-gray-600 font-bold'>Lastest Post</h1>
-      <CardPost/>
+    <div className='w-screen h-screen flex py-20 px-10 flex-col items-center gap-20'>
+      {/* untuk menampilkan 1 section yang di panggil bagian feature */}
+      <TestimonialSection/>
     </div>
   )
 }
